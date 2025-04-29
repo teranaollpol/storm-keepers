@@ -4,3 +4,4 @@
 - 2025-04-28: clean up unused imports
 - 2025-04-28: update contract compiler
 - 2025-04-29: add initial project scaffold
+- 2025-04-29: update contract compiler
