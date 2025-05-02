@@ -6,3 +6,4 @@
 - 2025-04-29: add initial project scaffold
 - 2025-04-29: update contract compiler
 - 2025-04-29: refactor contract for gas efficiency
+- 2025-05-02: improve error handling in deploy script
