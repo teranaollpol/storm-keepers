@@ -10,3 +10,4 @@
 - 2025-05-05: fix mint logic edge case
 - 2025-05-06: add opensea metadata fields
 - 2025-05-06: bump dependency versions
+- 2025-05-06: fix nonce handling in mint
