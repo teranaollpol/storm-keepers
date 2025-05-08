@@ -11,3 +11,4 @@
 - 2025-05-06: add opensea metadata fields
 - 2025-05-06: bump dependency versions
 - 2025-05-06: fix nonce handling in mint
+- 2025-05-08: update license headers
