@@ -13,3 +13,4 @@
 - 2025-05-06: fix nonce handling in mint
 - 2025-05-08: update license headers
 - 2025-06-01: add frontend skeleton
+- 2025-06-01: add initial project scaffold
