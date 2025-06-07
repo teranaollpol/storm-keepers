@@ -15,3 +15,4 @@
 - 2025-06-01: add frontend skeleton
 - 2025-06-01: add initial project scaffold
 - 2025-06-07: fix nonce handling in mint
+- 2025-06-07: improve error handling in deploy script
