@@ -16,3 +16,4 @@
 - 2025-06-01: add initial project scaffold
 - 2025-06-07: fix nonce handling in mint
 - 2025-06-07: improve error handling in deploy script
+- 2025-06-11: add collection config
