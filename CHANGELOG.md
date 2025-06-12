@@ -18,3 +18,4 @@
 - 2025-06-07: improve error handling in deploy script
 - 2025-06-11: add collection config
 - 2025-06-11: reduce contract size
+- 2025-06-12: update contract compiler
