@@ -20,3 +20,4 @@
 - 2025-06-11: reduce contract size
 - 2025-06-12: update contract compiler
 - 2025-06-13: add metadata generation script
+- 2025-06-13: update README with setup instructions
