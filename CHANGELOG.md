@@ -22,3 +22,4 @@
 - 2025-06-13: add metadata generation script
 - 2025-06-13: update README with setup instructions
 - 2025-06-13: add security notes
+- 2025-06-14: document deployment steps
