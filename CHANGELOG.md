@@ -24,3 +24,4 @@
 - 2025-06-13: add security notes
 - 2025-06-14: document deployment steps
 - 2025-06-14: add initial project scaffold
+- 2025-06-15: tweak gas limits in config
