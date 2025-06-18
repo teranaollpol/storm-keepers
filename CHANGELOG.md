@@ -25,3 +25,4 @@
 - 2025-06-14: document deployment steps
 - 2025-06-14: add initial project scaffold
 - 2025-06-15: tweak gas limits in config
+- 2025-06-18: style landing page
