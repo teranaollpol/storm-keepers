@@ -28,3 +28,4 @@
 - 2025-06-18: style landing page
 - 2025-06-18: update README with setup instructions
 - 2025-06-19: wire up wallet connect
+- 2025-06-19: fix mint logic edge case
