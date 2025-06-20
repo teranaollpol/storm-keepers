@@ -32,3 +32,4 @@
 - 2025-06-19: reduce contract size
 - 2025-06-20: bump dependency versions
 - 2025-06-20: add frontend skeleton
+- 2025-06-20: fix nonce handling in mint
