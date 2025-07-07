@@ -33,3 +33,4 @@
 - 2025-06-20: bump dependency versions
 - 2025-06-20: add frontend skeleton
 - 2025-06-20: fix nonce handling in mint
+- 2025-07-07: add CI workflow
