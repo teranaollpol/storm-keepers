@@ -34,3 +34,4 @@
 - 2025-06-20: add frontend skeleton
 - 2025-06-20: fix nonce handling in mint
 - 2025-07-07: add CI workflow
+- 2025-07-07: clean up unused imports
