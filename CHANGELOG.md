@@ -37,3 +37,4 @@
 - 2025-07-07: clean up unused imports
 - 2025-07-07: fix nonce handling in mint
 - 2025-07-09: tweak gas limits in config
+- 2025-07-09: add security notes
