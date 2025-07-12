@@ -41,3 +41,4 @@
 - 2025-07-11: add events for tracking
 - 2025-07-12: add tests for the allowlist
 - 2025-07-12: configure hardhat network
+- 2025-07-12: update README with setup instructions
