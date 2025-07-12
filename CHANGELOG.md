@@ -39,3 +39,4 @@
 - 2025-07-09: tweak gas limits in config
 - 2025-07-09: add security notes
 - 2025-07-11: add events for tracking
+- 2025-07-12: add tests for the allowlist
