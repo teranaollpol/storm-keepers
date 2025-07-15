@@ -44,3 +44,4 @@
 - 2025-07-12: update README with setup instructions
 - 2025-07-15: add metadata generation script
 - 2025-07-15: configure hardhat network
+- 2025-07-15: add initial project scaffold
