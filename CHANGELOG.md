@@ -46,3 +46,4 @@
 - 2025-07-15: configure hardhat network
 - 2025-07-15: add initial project scaffold
 - 2025-07-16: add frontend skeleton
+- 2025-07-16: clean up unused imports
