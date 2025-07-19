@@ -48,3 +48,4 @@
 - 2025-07-16: add frontend skeleton
 - 2025-07-16: clean up unused imports
 - 2025-07-18: add .env.example
+- 2025-07-19: reduce contract size
