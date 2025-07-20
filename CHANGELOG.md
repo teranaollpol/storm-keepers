@@ -49,3 +49,4 @@
 - 2025-07-16: clean up unused imports
 - 2025-07-18: add .env.example
 - 2025-07-19: reduce contract size
+- 2025-07-20: add initial project scaffold
