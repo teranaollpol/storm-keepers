@@ -52,3 +52,4 @@
 - 2025-07-20: add initial project scaffold
 - 2025-07-23: add initial project scaffold
 - 2025-07-23: fix royalty calculation
+- 2025-07-23: optimize tokenURI loop
