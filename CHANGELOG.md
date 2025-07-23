@@ -51,3 +51,4 @@
 - 2025-07-19: reduce contract size
 - 2025-07-20: add initial project scaffold
 - 2025-07-23: add initial project scaffold
+- 2025-07-23: fix royalty calculation
