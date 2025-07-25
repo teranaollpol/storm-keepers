@@ -53,3 +53,4 @@
 - 2025-07-23: add initial project scaffold
 - 2025-07-23: fix royalty calculation
 - 2025-07-23: optimize tokenURI loop
+- 2025-07-25: fix nonce handling in mint
