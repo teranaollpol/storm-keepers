@@ -56,3 +56,4 @@
 - 2025-07-25: fix nonce handling in mint
 - 2025-08-06: update contract compiler
 - 2025-08-06: configure hardhat network
+- 2025-08-06: reduce contract size
