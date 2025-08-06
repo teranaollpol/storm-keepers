@@ -54,3 +54,4 @@
 - 2025-07-23: fix royalty calculation
 - 2025-07-23: optimize tokenURI loop
 - 2025-07-25: fix nonce handling in mint
+- 2025-08-06: update contract compiler
