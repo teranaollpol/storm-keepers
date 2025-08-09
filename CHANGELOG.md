@@ -57,3 +57,4 @@
 - 2025-08-06: update contract compiler
 - 2025-08-06: configure hardhat network
 - 2025-08-06: reduce contract size
+- 2025-08-09: add .env.example
