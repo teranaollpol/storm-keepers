@@ -59,3 +59,4 @@
 - 2025-08-06: reduce contract size
 - 2025-08-09: add .env.example
 - 2025-08-09: add frontend skeleton
+- 2025-08-11: add frontend skeleton
